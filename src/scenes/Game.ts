@@ -55,6 +55,9 @@ export class Game extends BaseScene
         this.load.image('PirateBoat', 'assets/PirateBoat.png');
         this.load.spritesheet('PlumeSmoke', 'assets/PlumeSmoke.png', {frameWidth: 64, frameHeight: 120});
 
+        this.load.image('CoopBackground', 'assets/Coop.png');
+        this.load.spritesheet('Andrew', 'assets/Andrew.png', {frameWidth: 99, frameHeight: 83});
+
         this.load.image('SelfiesBackground', 'assets/SelfiesBackground.png');
     }
 
