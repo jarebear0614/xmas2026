@@ -24,8 +24,8 @@ export class Game extends BaseScene
     isRightKeyDown: boolean = false;
     isPreviousRightKeyDown: boolean = false;
 
-    //currentDate: Date = new Date(new Date().toLocaleDateString());
-    currentDate: Date = new Date(2026, 12, 25);
+    currentDate: Date = new Date(new Date().toLocaleDateString());
+    //currentDate: Date = new Date(2026, 11, 12);
     currentDisplayedDate?: string = undefined;
 
     affirmationDisplayed: boolean = false;
