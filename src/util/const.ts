@@ -10,7 +10,7 @@ type Affirmations = {
 export const AFFIRMATIONS: Affirmations = 
 {
     "12/1/2026": "Walking hand in hand with you is among my greatest wishes and my greatest wants.",
-    "12/2/2026": "If we participated in Love is Blind I know I'd choose you and there'd be couple before or after us who compares.",
+    "12/2/2026": "If we participated in Love is Blind I know I'd choose you and there'd be no couple before or after us who compares.",
     "12/3/2026": "We embarked on our Final Fantasy adventures a couple years ago, but I want you to know again how much I appreciate it. Crystals are central to many FF games, so I chose a crystal to represent our journey.",
     "12/4/2026": "I know you miss Andrew but take note of all the good he did for you and all the good you did for him. He's living his best life and so are you.",
     "12/5/2026": "I appreciate that even when I look homeless you still love me as much as I love you.",
@@ -23,7 +23,7 @@ export const AFFIRMATIONS: Affirmations =
     "12/12/2026": "You best start believing in Love stories, because yer in one. One that would stand the test of time to the point that we'd hear about it in our future lives.",
     "12/13/2026": "I was attempting to draw this one, but it just turned out terrifying. I like this scene because it reminds me of you, picking me out from the crowd and knowing that there's something special there.",
     "12/14/2026": "A little sitting area right in the middle of the P. It's almost like my P is a nice sitting area for you. Eh? EH!?",
-    "12/15/2026": "I'm cheating a little bit because this is from last year, but dressing up as you and making your birthday special is so special to me.",
+    "12/15/2026": "I'm cheating a little bit because this is from last year, but dressing up as you and making your birthday special is so important to me.",
     "12/16/2026": "Sitting across from you, seeing your eyes light up... It was and always will be a sight engraved in my memory.",
     "12/17/2026": "Love, I'm with you on the long road, building out our cat cafe, forever and always by your side.",
     "12/18/2026": "Of course, the space scene. The one I didn't know that would play your text tone haha. Experiencing this again with you is a permanent memory.",
