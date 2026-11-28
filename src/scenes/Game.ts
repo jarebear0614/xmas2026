@@ -58,6 +58,8 @@ export class Game extends BaseScene
         this.load.image('CoopBackground', 'assets/Coop.png');
         this.load.spritesheet('Andrew', 'assets/Andrew.png', {frameWidth: 99, frameHeight: 83});
 
+        this.load.image('GamesBackground', 'assets/GamesBackground.png');
+
         this.load.image('SelfiesBackground', 'assets/SelfiesBackground.png');
     }
 
